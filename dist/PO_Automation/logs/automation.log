@@ -1,0 +1,68 @@
+2026-03-26 10:31:15,638 [INFO] __main__ — ===== AUTOMASI DIMULAI =====
+2026-03-26 10:31:15,766 [INFO] modules.sap_connector — Koneksi SAP berhasil.
+2026-03-26 10:31:15,766 [INFO] modules.excel_handler — Membaca file Excel: D:\UIPATH\PURCHASE ORDER DETAIL.xlsx
+2026-03-26 10:31:18,017 [INFO] modules.excel_handler — Total baris: 18 | Pending PO: 8
+2026-03-26 10:31:18,017 [INFO] __main__ — ===== VENDOR: 2100110 =====
+2026-03-26 10:31:18,017 [INFO] modules.sap_po_creator — Membuka transaksi ME21N
+2026-03-26 10:31:25,153 [INFO] modules.sap_po_creator — Document Overview sudah ON
+2026-03-26 10:31:25,153 [INFO] __main__ —   -- PR 1600000299 (1/1) --
+2026-03-26 10:31:25,160 [INFO] modules.sap_po_creator — [PR Pertama] PR=1600000299 | Items=['10', '20', '30']
+2026-03-26 10:31:33,938 [INFO] modules.sap_po_creator — Purchase Requisitions dipilih via keyboard
+2026-03-26 10:31:33,946 [INFO] modules.sap_po_creator — Halaman filter PR siap
+2026-03-26 10:31:34,465 [INFO] modules.sap_po_creator — Filter Open only & Released only dicentang
+2026-03-26 10:31:35,008 [INFO] modules.sap_po_creator — PR diinput: 1600000299
+2026-03-26 10:31:43,821 [INFO] modules.sap_po_creator — Execute PR=1600000299
+2026-03-26 10:34:20,436 [INFO] __main__ — ===== AUTOMASI DIMULAI =====
+2026-03-26 10:34:20,479 [INFO] modules.sap_connector — Koneksi SAP berhasil.
+2026-03-26 10:34:20,479 [INFO] modules.excel_handler — Membaca file Excel: D:\UIPATH\PURCHASE ORDER DETAIL.xlsx
+2026-03-26 10:34:22,602 [INFO] modules.excel_handler — Total baris: 18 | Pending PO: 8
+2026-03-26 10:34:22,617 [INFO] __main__ — ===== VENDOR: 2100110 =====
+2026-03-26 10:34:22,619 [INFO] modules.sap_po_creator — Membuka transaksi ME21N
+2026-03-26 10:34:26,839 [INFO] modules.sap_po_creator — Document Overview sudah ON
+2026-03-26 10:34:26,839 [INFO] __main__ —   -- PR 1600000299 (1/1) --
+2026-03-26 10:34:26,848 [INFO] modules.sap_po_creator — [PR Pertama] PR=1600000299 | Items=['10', '20', '30']
+2026-03-26 10:34:35,548 [INFO] modules.sap_po_creator — Purchase Requisitions dipilih via keyboard
+2026-03-26 10:34:50,571 [ERROR] __main__ — ERROR input PR=1600000299: Halaman filter PR tidak muncul
+2026-03-26 10:34:50,571 [WARNING] __main__ — Vendor 2100110 dilewati karena error
+2026-03-26 10:34:50,574 [INFO] __main__ — ===== VENDOR: 2100118 =====
+2026-03-26 10:34:50,576 [INFO] modules.sap_po_creator — Membuka transaksi ME21N
+2026-03-26 10:34:54,430 [INFO] modules.sap_po_creator — Document Overview sudah ON
+2026-03-26 10:34:54,432 [INFO] __main__ —   -- PR 1600000301 (1/3) --
+2026-03-26 10:34:54,438 [INFO] modules.sap_po_creator — [PR Pertama] PR=1600000301 | Items=['10']
+2026-03-26 10:35:02,534 [INFO] __main__ — ===== AUTOMASI DIMULAI =====
+2026-03-26 10:35:02,566 [INFO] modules.sap_connector — Koneksi SAP berhasil.
+2026-03-26 10:35:02,566 [INFO] modules.excel_handler — Membaca file Excel: D:\UIPATH\PURCHASE ORDER DETAIL.xlsx
+2026-03-26 10:35:04,836 [INFO] modules.excel_handler — Total baris: 18 | Pending PO: 8
+2026-03-26 10:35:04,836 [INFO] __main__ — ===== VENDOR: 2100110 =====
+2026-03-26 10:35:04,853 [INFO] modules.sap_po_creator — Membuka transaksi ME21N
+2026-03-26 10:35:09,071 [INFO] modules.sap_po_creator — Document Overview sudah ON
+2026-03-26 10:35:09,071 [INFO] __main__ —   -- PR 1600000299 (1/1) --
+2026-03-26 10:35:09,078 [INFO] modules.sap_po_creator — [PR Pertama] PR=1600000299 | Items=['10', '20', '30']
+2026-03-26 10:35:17,576 [INFO] modules.sap_po_creator — Purchase Requisitions dipilih via keyboard
+2026-03-26 10:35:17,581 [INFO] modules.sap_po_creator — Halaman filter PR siap
+2026-03-26 10:35:18,106 [INFO] modules.sap_po_creator — Filter Open only & Released only dicentang
+2026-03-26 10:35:18,653 [INFO] modules.sap_po_creator — PR diinput: 1600000299
+2026-03-26 10:35:26,814 [INFO] modules.sap_po_creator — Execute PR=1600000299
+2026-03-26 10:35:28,318 [INFO] modules.sap_po_creator — Form Create PO siap via 'shell[0]' (attempt 1)
+2026-03-26 10:35:28,318 [INFO] modules.sap_po_creator — Form Create PO siap → siap Adopt
+2026-03-26 10:35:28,318 [INFO] modules.sap_po_creator — Input Vendor=2100110 | Org=P100 | Group=P02
+2026-03-26 10:35:28,320 [INFO] modules.sap_po_creator — Header: TERBUKA (0013)
+2026-03-26 10:35:28,322 [ERROR] __main__ — ERROR input_vendor_and_org PR=1600000299: Property '<unknown>.text' can not be set.
+2026-03-26 10:35:28,328 [WARNING] __main__ — Vendor 2100110 dilewati karena error
+2026-03-26 10:35:28,328 [INFO] __main__ — ===== VENDOR: 2100118 =====
+2026-03-26 10:35:28,333 [INFO] modules.sap_po_creator — Membuka transaksi ME21N
+2026-03-26 13:29:43,445 [INFO] __main__ — ===== AUTOMASI DIMULAI =====
+2026-03-26 13:29:43,445 [ERROR] modules.sap_connector — Gagal konek ke SAP: (-2147221020, 'Invalid syntax', None, None)
+2026-03-26 13:39:10,698 [INFO] __main__ — ===== AUTOMASI DIMULAI =====
+2026-03-26 13:39:10,749 [INFO] modules.sap_connector — Koneksi SAP berhasil.
+2026-03-26 13:39:10,751 [INFO] modules.excel_handler — Membaca file Excel: D:\UIPATH\PURCHASE ORDER DETAIL.xlsx
+2026-03-26 13:39:13,010 [INFO] modules.excel_handler — Total baris: 18 | Pending PO: 8
+2026-03-26 13:39:13,017 [INFO] __main__ — ===== VENDOR: 2100110 =====
+2026-03-26 13:39:13,021 [INFO] modules.sap_po_creator — Membuka transaksi ME21N
+2026-03-26 13:39:19,185 [INFO] modules.sap_po_creator — Document Overview sudah ON
+2026-03-26 13:39:19,186 [INFO] __main__ —   -- PR 1600000299 (1/1) --
+2026-03-26 13:39:19,191 [INFO] modules.sap_po_creator — [PR Pertama] PR=1600000299 | Items=['10', '20', '30']
+2026-03-26 13:39:28,142 [INFO] modules.sap_po_creator — Purchase Requisitions dipilih via keyboard
+2026-03-26 13:39:28,152 [INFO] modules.sap_po_creator — Halaman filter PR siap
+2026-03-26 13:39:28,670 [INFO] modules.sap_po_creator — Filter Open only & Released only dicentang
+2026-03-26 13:39:29,528 [INFO] modules.sap_po_creator — PR diinput: 1600000299
